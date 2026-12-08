@@ -6,6 +6,8 @@
   <component name="ChangeListManager">
     <list default="true" id="90276d89-c979-421b-bdae-204593f7e197" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -15,6 +17,65 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0000000004466922" />
+      <entry key="MS500" value="1.0143126866616832" />
+      <entry key="S2" value="1.8034966753822697" />
+      <entry key="S5" value="3.992293585451263" />
+      <entry key="S10" value="6.4475973881914515" />
+      <entry key="S30" value="11.223824555186857" />
+      <entry key="S60" value="15.11639200086338" />
+      <entry key="M2" value="20.068559244378736" />
+      <entry key="M5" value="30.673416242199778" />
+      <entry key="M10" value="42.71877217174043" />
+      <entry key="M15" value="50.36389590131833" />
+      <entry key="M30" value="61.698957902701" />
+      <entry key="H1" value="69.41169333355766" />
+      <entry key="H2" value="73.94167898059064" />
+      <entry key="H4" value="76.40065148931271" />
+      <entry key="D1" value="78.55665286906701" />
+      <entry key="W1" value="78.93641176632636" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="8.620146448310274E-4" />
+      <entry key="MS500" value="0.24630038308165098" />
+      <entry key="S2" value="1.3110310775158043" />
+      <entry key="S5" value="3.556003660212309" />
+      <entry key="S10" value="6.087410762734742" />
+      <entry key="S30" value="11.026946650780063" />
+      <entry key="S60" value="14.993930656627246" />
+      <entry key="M2" value="19.98324302593735" />
+      <entry key="M5" value="30.611527319784948" />
+      <entry key="M10" value="42.6752501515962" />
+      <entry key="M15" value="50.330599725804475" />
+      <entry key="M30" value="61.67956159418135" />
+      <entry key="H1" value="69.40115689311985" />
+      <entry key="H2" value="73.93617791866437" />
+      <entry key="H4" value="76.39783950484085" />
+      <entry key="D1" value="78.55617537717734" />
+      <entry key="W1" value="78.93634333306912" />
+    </decayedShown>
+  </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 0
 }</component>
@@ -23,22 +84,22 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "disable.download.node.interpreter.editor.notification": "true",
-    "git-widget-placeholder": "testingNewBranches",
-    "javascript.preferred.runtime.type.id": "node",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;disable.download.node.interpreter.editor.notification&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;testingNewBranches&quot;,
+    &quot;javascript.preferred.runtime.type.id&quot;: &quot;node&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;
   }
-}]]></component>
+}</component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -55,6 +116,9 @@
       <updated>1795611944767</updated>
       <workItem from="1795611944768" duration="947000" />
       <workItem from="1796636146422" duration="634000" />
+      <workItem from="1796653935304" duration="6000" />
+      <workItem from="1796660717114" duration="2785000" />
+      <workItem from="1796670438013" duration="4513000" />
     </task>
     <servers />
   </component>
